@@ -6,6 +6,9 @@ Lumirig lists the devices connected to your PC and puts their controls in one wi
 
 > **Status: in development.** There is no public release yet. This page describes what the first version is being built to do. Details may change after testing on real hardware.
 
+## AI Notice
+- This application was made with the help of Opus 5.6 Source code is fully available for viewing and recommended if you're unsure about using this product 
+
 ## Features
 
 - **Live device list.** Shows what is connected right now and updates when you plug in, unplug or swap something.
