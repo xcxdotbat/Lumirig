@@ -21,6 +21,20 @@ Lumirig lists the devices connected to your PC and puts their controls in one wi
 - **Graphics card.** Fan curve, power limit and clock offsets for NVIDIA cards.
 - **Light and dark mode.** Both use an aurora background.
 
+## Showcase
+
+![Lumirig showing connected devices and batteries in light and dark mode](images/showcase-1-devices.png)
+
+![Lumirig lighting screen with keyboard colors and effects](images/showcase-2-lighting.png)
+
+![Lumirig GPU fan curve with live fan speeds and temperatures](images/showcase-3-gpu-and-sensors.png)
+
+![Lumirig macro editor with a five-step macro](images/showcase-4-macros.png)
+
+![Lumirig battery strip on the Windows taskbar with its pop-up](images/showcase-5-taskbar.png)
+
+*Design previews with sample readings. The finished app may look different.*
+
 ## How it works
 
 For each device, Lumirig uses the best source available:
