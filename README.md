@@ -23,15 +23,15 @@ Lumirig lists the devices connected to your PC and puts their controls in one wi
 
 ## Showcase
 
-![Lumirig showing connected devices and batteries in light and dark mode]([Preivew-Pictures/showcase-1-devices.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-1-devices.png))
+![Lumirig showing connected devices and batteries in light and dark mode]([Preview-Pictures/showcase-1-devices.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-1-devices.png))
 
-![Lumirig lighting screen with keyboard colors and effects]([Preivew-Pictures/showcase-2-lighting.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-2-lighting.png))
+![Lumirig lighting screen with keyboard colors and effects]([Preview-Pictures/showcase-2-lighting.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-2-lighting.png))
 
-![Lumirig GPU fan curve with live fan speeds and temperatures]([Preivew-Pictures/showcase-3-gpu-and-sensors.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-3-gpu-and-sensors.png))
+![Lumirig GPU fan curve with live fan speeds and temperatures]([Preview-Pictures/showcase-3-gpu-and-sensors.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-3-gpu-and-sensors.png))
 
-![Lumirig macro editor with a five-step macro]([Preivew-Pictures/showcase-4-macros.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-4-macros.png))
+![Lumirig macro editor with a five-step macro]([Preview-Pictures/showcase-4-macros.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-4-macros.png))
 
-![Lumirig battery strip on the Windows taskbar with its pop-up]([Preivew-Pictures/showcase-5-taskbar.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-5-taskbar.png))
+![Lumirig battery strip on the Windows taskbar with its pop-up]([Preview-Pictures/showcase-5-taskbar.png](https://github.com/xcxdotbat/Lumirig/blob/933f3583205398e539e71c3f2da96e6063aeab07/Preview-Pictures/showcase-5-taskbar.png))
 
 *Design previews with sample readings. The finished app may look different.*
 
